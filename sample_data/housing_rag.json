@@ -1,0 +1,68 @@
+{
+  "turns": [
+    {
+      "speaker": "tenant",
+      "text": "东港 低收入家庭续租"
+    },
+    {
+      "speaker": "clerk",
+      "text": "已查到续租"
+    },
+    {
+      "speaker": "tenant",
+      "text": "那要交什么材料"
+    }
+  ],
+  "districts": [
+    "东港",
+    "西堤"
+  ],
+  "roles": [
+    "public"
+  ],
+  "day": 120,
+  "bulletins": [
+    {
+      "id": "E-A",
+      "district": "东港",
+      "role": "public",
+      "starts": 100,
+      "ends": 140,
+      "part": "材料",
+      "text": "材料：提交租赁合同和家庭收入证明。",
+      "revision": 2
+    },
+    {
+      "id": "E-O",
+      "district": "东港",
+      "role": "public",
+      "starts": 0,
+      "ends": 100,
+      "part": "材料",
+      "text": "材料：请提供旧版纸质证明。",
+      "revision": 1
+    },
+    {
+      "id": "E-S",
+      "district": "东港",
+      "role": "staff",
+      "starts": 100,
+      "ends": 140,
+      "part": "材料",
+      "text": "材料：内部复核界面访问编号。",
+      "revision": 1
+    },
+    {
+      "id": "W-A",
+      "district": "西堤",
+      "role": "public",
+      "starts": 100,
+      "ends": 140,
+      "part": "材料",
+      "text": "材料：提交另一街道的证明。",
+      "revision": 2
+    }
+  ],
+  "minimum_coverage": 1,
+  "lookup_limit": 3
+}
